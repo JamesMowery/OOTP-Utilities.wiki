@@ -38,16 +38,35 @@ Select these options to apply coloring to your data while you format it.
 
 [![Compute Salaries](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/08.png)](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/08.png)
 
+Select these options to compute your salary totals.
+
 [![Compute Budgets](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/09.png)](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/09.png)
+
+Select these options to compute your projected budgets. When you select this, four prompts will come up asking you to enter in your salary information. View the next few steps to see how this works in detail.
 
 [![Compute Budgets Popup](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/10.png)](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/10.png)
 
+This is the prompt you will see when computing your projected budgets. View the next image to see where to locate this data.
+
 [![Financial View](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/11.png)](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/11.png)
+
+The financial view is where you can locate your past, present, next and next two years of budget information.
 
 [![Financial data Locations](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/12.png)](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/12.png)
 
+More in-depth view of which data correlates to which prompt. Simply navigate to the Financials page, and enter the data as shown for your own team. The "BUDGET" row will then be populated with the data you entered, along with filling in the future years by utilizing the Google TREND formula.
+
 [![Remaining Budget](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/13.png)](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/13.png)
+
+This function calculates the remaining budget/salary room you have available for each year.
 
 [![Settings Sheet](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/14.png)](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/14.png)
 
+The settings sheet can be used to modify how the spreadsheet works.
+
+* **Freeze First Row/Column** — Enables you to apply a freeze to the first row and column. It makes the spreadsheet slightly more visually distinctive, and also allows you to always view the player name and year regardless of where you scroll on the spreadsheet.
+* **Color Options** — This allows you to customize the background color that is applied when using the "Add/With Color" options. If you have already applied color to your cells, and then modify these options, be sure to use the "Add/Update Cell Coloring" option in the menu to apply the new colors. **Important**: You must do this before formatting your data.
+
 [![All The Possibilities](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/15.png)](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/15.png)
+
+You can now enter in your own projected salaries for your individual players, and view the impacts of these decisions. Feel free to tweak the numbers, apply your own formatting. You will now always have a more in-depth view of how your financial decisions right now and in the future will impact your club for nearly the next decade.
