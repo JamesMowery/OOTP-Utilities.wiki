@@ -11,3 +11,15 @@
 [![Install](https://github.com/JamesMowery/OOTP-Utilities/blob/master/docs/img/installation_06.png)](https://github.com/JamesMowery/OOTP-Utilities/blob/master/docs/img/installation_06.png)
 
 [![Install](https://github.com/JamesMowery/OOTP-Utilities/blob/master/docs/img/installation_07.png)](https://github.com/JamesMowery/OOTP-Utilities/blob/master/docs/img/installation_07.png)
+
+[![Install](https://github.com/JamesMowery/OOTP-Utilities/blob/master/docs/img/installation_08.png)](https://github.com/JamesMowery/OOTP-Utilities/blob/master/docs/img/installation_08.png)
+
+[![Install](https://github.com/JamesMowery/OOTP-Utilities/blob/master/docs/img/installation_09.png)](https://github.com/JamesMowery/OOTP-Utilities/blob/master/docs/img/installation_09.png)
+
+[![Install](https://github.com/JamesMowery/OOTP-Utilities/blob/master/docs/img/installation_10.png)](https://github.com/JamesMowery/OOTP-Utilities/blob/master/docs/img/installation_10.png)
+
+[![Install](https://github.com/JamesMowery/OOTP-Utilities/blob/master/docs/img/installation_11.png)](https://github.com/JamesMowery/OOTP-Utilities/blob/master/docs/img/installation_11.png)
+
+[![Install](https://github.com/JamesMowery/OOTP-Utilities/blob/master/docs/img/installation_12.png)](https://github.com/JamesMowery/OOTP-Utilities/blob/master/docs/img/installation_12.png)
+
+[![Install](https://github.com/JamesMowery/OOTP-Utilities/blob/master/docs/img/installation_13.png)](https://github.com/JamesMowery/OOTP-Utilities/blob/master/docs/img/installation_13.png)
