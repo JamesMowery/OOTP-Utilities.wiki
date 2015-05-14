@@ -1,3 +1,5 @@
+If you haven't already, please read the **OOTP Utilities Visual Installation Guide** before using: https://github.com/JamesMowery/OOTP-Utilities/wiki/OOTP-Utilities-Visual-Install-Guide
+
 [![Salary Screen](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/01.png)](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/01.png)
 
 Navigate to the salaries screen by going to Your Team > Front Office > Salaries. Then click the red "Open In External Browser" on the top right.
