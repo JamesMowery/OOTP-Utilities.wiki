@@ -52,4 +52,4 @@ After you accept the permissions, you can use OOTP Utilities as normal.
 
 You've now completed the installation!
 
-Navigate to the Visual Guide to learn how to use OOTP Utilities. https://github.com/JamesMowery/OOTP-Utilities/wiki/OOTP-Utilities-Visual-Guide
+Navigate to the Visual Guide to learn how to use OOTP Utilities: https://github.com/JamesMowery/OOTP-Utilities/wiki/OOTP-Utilities-Visual-Usage-Guide
