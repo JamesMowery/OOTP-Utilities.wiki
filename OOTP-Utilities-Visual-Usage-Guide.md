@@ -68,6 +68,8 @@ The settings sheet can be used to modify how the spreadsheet works.
 
 * **Freeze First Row/Column** — Enables you to apply a freeze to the first row and column. It makes the spreadsheet slightly more visually distinctive, and also allows you to always view the player name and year regardless of where you scroll on the spreadsheet.
 * **Color Options** — This allows you to customize the background color that is applied when using the "Add/With Color" options. If you have already applied color to your cells, and then modify these options, be sure to use the "Add/Update Cell Coloring" option in the menu to apply the new colors. **Important**: You must do this before formatting your data.
+* **Number Format** — This affects how the numbers are represented. You can tweak this to your own personal preference. I'd recommend reading the link within the spreadsheet for more information. But I imagine you'd probably find this most useful if you're using a different currency.
+* **Row Text** — This modifies what is written in the first cell of each row for the computed salary TOTAL, the BUDGET, and the REMAINING salary/budget room. You can modify these, but the default is probably good for most people.
 
 [![All The Possibilities](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/15.png)](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/15.png)
 
