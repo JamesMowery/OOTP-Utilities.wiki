@@ -31,17 +31,17 @@ Here's quick overview of the options:
 
 Select these options to apply coloring to your data before you format it.
 
-[![Format With Color](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/07.png)](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/07.png)
+[![Format With Color](THE_IMG)](THE_IMG)
 
-Select these options to apply coloring to your data while you format it.
+(SIMPLE FORMAT PLACEHOLDER)
 
-[![Compute Salaries](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/08.png)](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/08.png)
+[![Compute Salaries](THE_IMG)](THE_IMG)
 
-Select these options to compute your salary totals.
+(EXPERT FORMAT PLACEHOLDER)
 
 [![Compute Budgets](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/09.png)](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/09.png)
 
-Select these options to compute your projected budgets. When you select this, four prompts will come up asking you to enter in your salary information. View the next few steps to see how this works in detail.
+Select these options to compute your projected budgets. When you select this, three prompts will come up asking you to enter in your salary information. View the next few steps to see how this works in detail.
 
 [![Compute Budgets Popup](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/10.png)](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/10.png)
 
@@ -49,15 +49,11 @@ This is the prompt you will see when computing your projected budgets. View the 
 
 [![Financial View](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/11.png)](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/11.png)
 
-The financial view is where you can locate your past, present, next and next two years of budget information.
+The financial view is where you can locate your present and next two years of budget information.
 
 [![Financial data Locations](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/12.png)](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/12.png)
 
 More in-depth view of which data correlates to which prompt. Simply navigate to the Financials page, and enter the data as shown for your own team. The "BUDGET" row will then be populated with the data you entered, along with filling in the future years by utilizing the Google TREND formula.
-
-[![Remaining Budget](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/13.png)](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/13.png)
-
-This function calculates the remaining budget/salary room you have available for each year.
 
 [![Settings Sheet](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/14.png)](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/14.png)
 
