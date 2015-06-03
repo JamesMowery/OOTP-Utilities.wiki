@@ -31,13 +31,17 @@ Here's quick overview of the options:
 
 Select these options to apply coloring to your data before you format it.
 
-[![Format With Color](THE_IMG)](THE_IMG)
+[![Simple Format](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/07.png)](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/07.png)
 
-(SIMPLE FORMAT PLACEHOLDER)
+Formatting your data makes it usable by the spreadsheet, while also making the data itself more readable and modifiable. Additionally, formatting your data adds additional rows at the end of the sheet that enables you to further understand your data.
 
-[![Compute Salaries](THE_IMG)](THE_IMG)
+With the **Simple Format** option, your data is formatted, and several rows are added to the end of the spreadsheet. The primary feature of the Simple format is that it adds only a single row for expenses which you can easily modify.
 
-(EXPERT FORMAT PLACEHOLDER)
+[![Expert Format](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/08.png)](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/08.png)
+
+The **Expert Format** option, like the Simple Format, also prepares the salary data in a way that makes it easy to interact with. However, the biggest difference is that the Expert Format exposes more expense data to you. This gives you the opportunity to further customize the data to your liking.
+
+The Simple and Expert formats, overall, do the same thing, they just expose different details to you, so be sure to test out both to see if you like the simple or more customizable methods of formatting and modifying your data.
 
 [![Compute Budgets](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/09.png)](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/09.png)
 
