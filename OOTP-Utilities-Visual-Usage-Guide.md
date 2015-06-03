@@ -43,10 +43,6 @@ The **Expert Format** option, like the Simple Format, also prepares the salary d
 
 The Simple and Expert formats, overall, do the same thing, they just expose different details to you, so be sure to test out both to see if you like the simple or more customizable methods of formatting and modifying your data.
 
-[![Compute Budgets](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/09.png)](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/09.png)
-
-Select these options to compute your projected budgets. When you select this, three prompts will come up asking you to enter in your salary information. View the next few steps to see how this works in detail.
-
 [![Compute Budgets Popup](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/10.png)](https://raw.githubusercontent.com/JamesMowery/OOTP-Utilities/master/docs/img/10.png)
 
 This is the prompt you will see when computing your projected budgets. View the next image to see where to locate this data.
